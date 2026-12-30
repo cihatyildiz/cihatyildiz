@@ -7,4 +7,4 @@ You can reach me from here:
   - LinkedIn: https://www.linkedin.com/in/cihatyildiz/
   - Twitter: https://twitter.com/cihatix
   - Blog: https://www.cihatyildiz.com
-  - Website: https://hackerspot.net=
+  - Website: https://hackerspot.net
